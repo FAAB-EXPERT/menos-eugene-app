@@ -4,7 +4,7 @@
   <p><strong>Le navigateur web desktop nouvelle génération : ultra-léger, propulsé par Rust &amp; Tauri v2, équipé d'un Notebook Data Science (.ipynb), d'un éditeur de Notes WYSIWYG et d'un Trousseau chiffré AES-256-GCM.</strong></p>
 
   <p>
-    <img src="https://img.shields.io/badge/Version-1.2.1-10b981?style=for-the-badge" alt="Version 1.2.1" />
+    <img src="https://img.shields.io/badge/Version-1.2.2-10b981?style=for-the-badge" alt="Version 1.2.2" />
     <img src="https://img.shields.io/badge/Moteur-Rust%20%2B%20Tauri%20v2-0f172a?style=for-the-badge&logo=rust" alt="Rust Tauri v2" />
     <img src="https://img.shields.io/badge/macOS-Intel%20%26%20Apple%20Silicon-334155?style=for-the-badge&logo=apple" alt="macOS" />
     <img src="https://img.shields.io/badge/Windows-x64-0284c7?style=for-the-badge&logo=windows" alt="Windows x64" />
@@ -43,31 +43,41 @@ Vous pouvez également récupérer directement les installateurs depuis la page 
 
 | Système d'exploitation | Architecture | Format & Fichier | Taille | Téléchargement direct |
 | :--- | :--- | :--- | :--- | :--- |
-| **macOS Intel** *(Monterey 12+ → Sequoia)* | `x86_64` | `.dmg` (`menos-eugene_1.2.1_x64.dmg`) | `6.4 Mo` | [Télécharger `.dmg` (Intel)](./macos-intel/menos-eugene_1.2.1_x64.dmg) · [Release v1.2.1](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.1/menos-eugene_1.2.1_x64.dmg) |
-| **macOS Intel** *(Archive `.app.zip`)* | `x86_64` | `.zip` (`menos-eugene_macos-intel.app.zip`) | `6.3 Mo` | [Télécharger `.app.zip` (Intel)](./macos-intel/menos-eugene_macos-intel.app.zip) · [Release v1.2.1](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.1/menos-eugene_macos-intel.app.zip) |
-| **macOS Apple Silicon** *(M1 / M2 / M3 / M4)* | `aarch64 (ARM64)` | `.dmg` (`menos-eugene_1.2.1_aarch64.dmg`) | `6.2 Mo` | [Télécharger `.dmg` (Silicon)](./macos-silicon/menos-eugene_1.2.1_aarch64.dmg) · [Release v1.2.1](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.1/menos-eugene_1.2.1_aarch64.dmg) |
-| **macOS Apple Silicon** *(Archive `.app.zip`)* | `aarch64 (ARM64)` | `.zip` (`menos-eugene_macos-silicon.app.zip`) | `5.9 Mo` | [Télécharger `.app.zip` (Silicon)](./macos-silicon/menos-eugene_macos-silicon.app.zip) · [Release v1.2.1](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.1/menos-eugene_macos-silicon.app.zip) |
-| **Windows 10 / 11** *(Installeur recommandé)* | `x86_64 (64-bit)` | `.exe` (`menos-eugene_1.2.1_x64-setup.exe`) | `4.7 Mo` | [Télécharger `.exe`](./windows-x64/menos-eugene_1.2.1_x64-setup.exe) · [Release v1.2.1](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.1/menos-eugene_1.2.1_x64-setup.exe) |
-| **Windows 10 / 11** *(Package MSI)* | `x86_64 (64-bit)` | `.msi` (`menos-eugene_1.2.1_x64_en-US.msi`) | `5.6 Mo` | [Télécharger `.msi`](./windows-x64/menos-eugene_1.2.1_x64_en-US.msi) · [Release v1.2.1](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.1/menos-eugene_1.2.1_x64_en-US.msi) |
-| **Linux** *(Debian / Ubuntu / Mint)* | `x86_64 (amd64)` | `.deb` (`menos-eugene_1.2.1_amd64.deb`) | `6.6 Mo` | [Télécharger `.deb`](./linux-x64/menos-eugene_1.2.1_amd64.deb) · [Release v1.2.1](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.1/menos-eugene_1.2.1_amd64.deb) |
-| **Linux** *(AppImage universel)* | `x86_64 (amd64)` | `.AppImage` (`menos-eugene_1.2.1_amd64.AppImage`) | `81 Mo` | [Télécharger `.AppImage`](./linux-x64/menos-eugene_1.2.1_amd64.AppImage) · [Release v1.2.1](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.1/menos-eugene_1.2.1_amd64.AppImage) |
+| **macOS Intel** *(Monterey 12+ → Sequoia)* | `x86_64` | `.dmg` (`menos-eugene_1.2.2_x64.dmg`) | `6.4 Mo` | [Télécharger `.dmg` (Intel)](./macos-intel/menos-eugene_1.2.2_x64.dmg) · [Release v1.2.2](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_1.2.2_x64.dmg) |
+| **macOS Intel** *(Archive `.app.zip`)* | `x86_64` | `.zip` (`menos-eugene_macos-intel.app.zip`) | `6.3 Mo` | [Télécharger `.app.zip` (Intel)](./macos-intel/menos-eugene_macos-intel.app.zip) · [Release v1.2.2](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_macos-intel.app.zip) |
+| **macOS Apple Silicon** *(M1 / M2 / M3 / M4)* | `aarch64 (ARM64)` | `.dmg` (`menos-eugene_1.2.2_aarch64.dmg`) | `6.2 Mo` | [Télécharger `.dmg` (Silicon)](./macos-silicon/menos-eugene_1.2.2_aarch64.dmg) · [Release v1.2.2](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_1.2.2_aarch64.dmg) |
+| **macOS Apple Silicon** *(Archive `.app.zip`)* | `aarch64 (ARM64)` | `.zip` (`menos-eugene_macos-silicon.app.zip`) | `5.9 Mo` | [Télécharger `.app.zip` (Silicon)](./macos-silicon/menos-eugene_macos-silicon.app.zip) · [Release v1.2.2](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_macos-silicon.app.zip) |
+| **Windows 10 / 11** *(Installeur recommandé)* | `x86_64 (64-bit)` | `.exe` (`menos-eugene_1.2.2_x64-setup.exe`) | `4.7 Mo` | [Télécharger `.exe`](./windows-x64/menos-eugene_1.2.2_x64-setup.exe) · [Release v1.2.2](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_1.2.2_x64-setup.exe) |
+| **Windows 10 / 11** *(Package MSI)* | `x86_64 (64-bit)` | `.msi` (`menos-eugene_1.2.2_x64_en-US.msi`) | `5.6 Mo` | [Télécharger `.msi`](./windows-x64/menos-eugene_1.2.2_x64_en-US.msi) · [Release v1.2.2](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_1.2.2_x64_en-US.msi) |
+| **Linux** *(Debian / Ubuntu / Mint)* | `x86_64 (amd64)` | `.deb` (`menos-eugene_1.2.2_amd64.deb`) | `6.6 Mo` | [Télécharger `.deb`](./linux-x64/menos-eugene_1.2.2_amd64.deb) · [Release v1.2.2](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_1.2.2_amd64.deb) |
+| **Linux** *(AppImage universel)* | `x86_64 (amd64)` | `.AppImage` (`menos-eugene_1.2.2_amd64.AppImage`) | `81 Mo` | [Télécharger `.AppImage`](./linux-x64/menos-eugene_1.2.2_amd64.AppImage) · [Release v1.2.2](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_1.2.2_amd64.AppImage) |
 
-> **Intégrité :** Empreintes SHA-256 disponibles dans [`SHA256SUMS.txt`](./SHA256SUMS.txt) ([Release v1.2.1](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.1/SHA256SUMS.txt)) · Manifeste de mise à jour : [`latest.json`](./latest.json).
+> **Intégrité :** Empreintes SHA-256 disponibles dans [`SHA256SUMS.txt`](./SHA256SUMS.txt) ([Release v1.2.2](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/SHA256SUMS.txt)) · Manifeste de mise à jour : [`latest.json`](./latest.json).
 
 > **Important :** Ce dépôt public héberge uniquement les **binaires et installateurs officiels prêts à l'emploi** pour les utilisateurs finaux.
 
 ---
 
-## Nouveautés de la version `v1.2.1`
+## Nouveautés de la version `v1.2.2`
+
+- **Correction critique des permissions Tauri v2 (24 commandes débloquées) :** ajout des autorisations ACL manquantes dans `build.rs` et `capabilities/default.json` pour **l'Explorateur de fichiers** (`ext_fs_*`), la **Bibliothèque PDF** (`library_*`) et **BI Studio / Data Engineering** (`de_*`), avec contrôle automatique de parité ACL à chaque compilation Rust.
+- **Explorateur de fichiers visible par défaut & connecté dans les 6 extensions :** ouvert automatiquement **en haut** lorsque le panneau est réduit et **à l'extrême droite** lorsqu'il est agrandi (Data Science, Bibliothèque PDF, BI Studio, Notes, Audio, Vidéo), avec affichage clair des erreurs éventuelles.
+- **Importations & clic direct fonctionnels partout :** ouverture/indexation directe des PDF (`library_register_path`), chargement instantané des CSV/JSON/TXT/Parquet (`de_parse_file_path`), insertion dans Notes et ajout/lecture dans Audio et Vidéo.
+- **Mise à jour automatique macOS fiabilisée :** remplacement via `ditto`, sauvegarde adjacente `${TARGET}.old`, repli privilèges administrateur (`osascript`) si `/Applications` n'est pas inscriptible, et journalisation dans `/tmp/menos-eugene-update.log`.
+
+<details>
+<summary>Voir les nouveautés de la version <code>v1.2.1</code></summary>
 
 - **Touches flèches (`← → ↑ ↓`) dans Google Mode IA :** filet de sécurité DOM compatible `<textarea>`, `<input>`, `contenteditable` et Shadow DOM (plus gestion propre des raccourcis curseur avec modificateur sous macOS).
 - **Vraie interface « BI Studio » :** import direct de fichiers structurés (`CSV`, `TSV`, `JSON`, `JSONL`, `NDJSON`, `Parquet`) et non structurés (`TXT`, `MD`, `LOG`), constructeur de tableaux de bord multi-widgets (`KPI`, `Barres`, `Courbe`, `Donut`, `Scatter`, `Tableau`) sans exiger DuckDB (qui reste externe et optionnel).
 - **Vraie interface « Bibliothèque PDF » :** boutons visibles **« + Importer PDF »** et **« Téléchargements »**, étagères, modes **Vertical continu** / **Flipbook**, couche texte sélectionnable et lecture vocale (**Sélection**, **Plage de pages**, **Tout**, `0.5×` à `2.5×`).
-- **Thèmes Clair/Sombre 100 % synchronisés :** harmonisation de `BI Studio`, `Bibliothèque PDF`, `DataPipelinesView`, `ExtensionFileExplorer` et de la modale de mise à jour sur les variables CSS `--me-*`.
-- **Explorateurs de fichiers adaptatifs :** positionnés **en haut** lorsque l'extension est réduite et **à l'extrême droite** lorsqu'elle est agrandie (Data Science, Bibliothèque PDF, BI Studio, Notes, Audio, Vidéo).
-- **Menu « Profil » toujours visible :** ancré dans le panneau latéral droit afin de ne plus jamais être masqué par les WebViews natives des sites web.
-- **Icônes PWA macOS HD conformes Apple HIG (`824/1024`) :** marge transparente de `100 px` sur canevas `1024×1024`, netteté améliorée et vrais logos HD pour les services sous-domaines (`Gmail`, `Drive`, `Docs`, `Sheets`, `Slides`, `Calendar`, `Meet`, `Keep`, `WhatsApp`).
-- **Mise à jour automatique sans quota :** lecture prioritaire de `latest.json` sur la branche publique `main` (avec repli sur GitHub Releases API).
+- **Thèmes Clair/Sombre 100 % synchronisés** sur les variables CSS `--me-*`.
+- **Explorateurs de fichiers adaptatifs** : en haut (réduit) et à l'extrême droite (agrandi).
+- **Menu « Profil » toujours visible** dans le panneau latéral droit.
+- **Icônes PWA macOS HD conformes Apple HIG (`824/1024`)** et logos HD pour les sous-domaines (`Gmail`, `Drive`, `Docs`, `Sheets`, `Slides`, `Calendar`, `Meet`, `Keep`, `WhatsApp`).
+- **Mise à jour automatique sans quota** via `latest.json` sur `main`.
+
+</details>
 
 <details>
 <summary>Voir les nouveautés de la version <code>v1.2.0</code></summary>
@@ -128,12 +138,12 @@ Vous pouvez également récupérer directement les installateurs depuis la page 
 ### Linux (`x64`)
 - **Debian / Ubuntu / Mint (`.deb`) :**
   ```bash
-  sudo apt install ./linux-x64/menos-eugene_1.2.1_amd64.deb
+  sudo apt install ./linux-x64/menos-eugene_1.2.2_amd64.deb
   ```
 - **AppImage universel :**
   ```bash
-  chmod +x menos-eugene_1.2.1_amd64.AppImage
-  ./menos-eugene_1.2.1_amd64.AppImage
+  chmod +x menos-eugene_1.2.2_amd64.AppImage
+  ./menos-eugene_1.2.2_amd64.AppImage
   ```
 
 ---
