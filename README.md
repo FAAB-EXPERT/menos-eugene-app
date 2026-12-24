@@ -22,9 +22,24 @@ Construit sur une architecture hybride **Rust + Tauri v2 + React**, Menos-Eugèn
 
 ---
 
-## Téléchargements officiels (v1.0.0)
+## Installation rapide en 1 commande (recommandée — sans alerte navigateur)
 
-Choisissez le programme d'installation correspondant à votre système d'exploitation ci-dessous (disponibles directement dans les dossiers du dépôt et sur la page [**Releases GitHub v1.0.0**](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/tag/v1.0.0)) :
+Télécharge automatiquement la dernière **Release GitHub officielle**, vérifie l'empreinte **SHA-256**, supprime l'attribut de quarantaine macOS / `Zone.Identifier` Windows et installe **Menos-Eugène** :
+
+- **macOS (Intel & Apple Silicon) / Linux :**
+  ```bash
+  curl -fsSL https://raw.githubusercontent.com/FAAB-EXPERT/menos-eugene-app/main/install.sh | bash
+  ```
+- **Windows 10 / 11 (PowerShell) :**
+  ```powershell
+  irm https://raw.githubusercontent.com/FAAB-EXPERT/menos-eugene-app/main/install.ps1 | iex
+  ```
+
+---
+
+## Téléchargements directs (GitHub Releases)
+
+Vous pouvez également récupérer directement les installateurs depuis la page [**Dernière Release GitHub**](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/latest) ou les liens ci-dessous :
 
 | Système d'exploitation | Architecture | Format & Fichier | Taille | Téléchargement direct |
 | :--- | :--- | :--- | :--- | :--- |
