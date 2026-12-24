@@ -1,4 +1,4 @@
-﻿$ErrorActionPreference = "Stop"
+$ErrorActionPreference = "Stop"
 
 $Repo = "FAAB-EXPERT/menos-eugene-app"
 $ApiUrl = "https://api.github.com/repos/$Repo/releases/latest"
