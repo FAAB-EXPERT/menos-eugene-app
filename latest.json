@@ -1,49 +1,49 @@
 {
-  "version": "1.2.2",
-  "name": "Menos-Eugène v1.2.2",
-  "notes": "### Correctifs & Nouveautés de Menos-Eugène v1.2.2\n\n- **Correction critique des permissions Tauri v2 (24 commandes débloquées)** : ajout des autorisations ACL manquantes dans `build.rs` et `capabilities/default.json` pour **l'Explorateur de fichiers** (`ext_fs_*`), la **Bibliothèque PDF** (`library_*`) et **BI Studio / Data Engineering** (`de_*`). Un contrôle automatique de parité ACL est désormais exécuté à chaque compilation Rust pour éviter tout futur blocage.\n- **Explorateur de fichiers visible par défaut & connecté dans les 6 extensions** : ouvert automatiquement **en haut** lorsque le panneau est réduit et **à l'extrême droite** lorsqu'il est agrandi (Data Science, Bibliothèque PDF, BI Studio, Notes, Lecteur Audio, Lecteur Vidéo), avec affichage clair des erreurs éventuelles.\n- **Importations & clic direct fonctionnels partout** :\n  - **Bibliothèque PDF** : `library_register_path` permet d'ouvrir/indexer immédiatement les PDF importés ou cliqués depuis l'explorateur.\n  - **BI Studio** : `de_parse_file_path` charge instantanément les fichiers structurés (`CSV`, `TSV`, `JSON`, `JSONL`, `NDJSON`, `Parquet`) et non structurés (`TXT`, `MD`, `LOG`) cliqués ou importés dans l'explorateur.\n  - **Notes, Audio & Vidéo** : insertion directe des fichiers texte/images dans la note active et ajout/lecture directe des pistes audio et vidéo depuis l'explorateur.\n- **Mise à jour automatique macOS fiabilisée** : remplacement via `ditto` (compatible cross-volume), sauvegarde adjacente `${TARGET}.old`, repli privilèges administrateur (`osascript`) si `/Applications` n'est pas inscriptible, et journalisation dans `/tmp/menos-eugene-update.log`.\n\nVérification d'intégrité incluse dans `SHA256SUMS.txt`.",
-  "release_url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/tag/v1.2.2",
-  "published_at": "2026-12-24T21:49:04Z",
+  "version": "1.2.3",
+  "name": "Menos-Eugène v1.2.3",
+  "notes": "### Correctifs & Nouveautés de Menos-Eugène v1.2.3\n\n- **Édition complète des Profils isolés** : ajout du champ **e-mail** (`email?: string`) sur chaque profil, bouton **Modifier (`✎`)** disponible sur tous les profils (y compris `Profil 1` et le profil actif) pour changer nom, e-mail et couleur **sans perdre les cookies/sessions**, plus raccourci **« Compte Google »** (`AccountChooser`).\n- **Curseur fluide dans Google Mode IA (macOS Intel)** : routage natif optimisé dans `macos_webview.rs`, déplacement synchrone 0 ms avec repaint silencieux du curseur (`forceCaretRepaint`), pause automatique du traducteur pendant la frappe (`typingUntil`), exemption des domaines `google.*` et debounce `180 ms` sur le filtre médias (`adblock.rs`).\n- **Catalogue massif de 165 extensions (`extensions-menos/catalog.json`)** :\n  - **Productivité & IA/Data** : `Horloge & Fuseaux`, `Agenda`, `Météo`, `LaTeX Studio`, séparation de `Data Engineering` et mise à jour de `Data Science`.\n  - **Dev, Moteurs externes & Convertisseurs** : `Code Studio`, `App Builder`, `App Migrator`, `Python`, `Node.js`, `Rust`, `Go`, `PHP`, `React`, `Next.js` (détection des toolchains externes sans alourdir le binaire).\n  - **20 Réseaux sociaux**, **8 Chat Pro**, **16 TV CI**, **18 Radios CI**, **27 Médias**, **12 Éducation**, **19 Emploi**, **13 Voyages** et **10 Shopping**.\n- **Nouveaux modules Studio IDE & Toolchains** : `StudioIdeWorkspace.tsx`, `src-tauri/src/toolchains.rs` (`POST /api/v1/toolchains/ensure`), nouvelles routes fichiers sandboxés (`/api/v1/ext-fs/write`, `duplicate`, `upload-b64`, `raw`), et amélioration du rendu d'icônes PWA macOS HIG.\n- **Spécification micro-frontends** : ajout de `MENOS_MICROFRONTEND_SPEC.md` (QQOQCCP, 5 Pourquoi, 5M Ishikawa, schéma `manifest.json`, SDK et feuille CSS officielle `--me-*`).\n\nVérification d'intégrité incluse dans `SHA256SUMS.txt`.",
+  "release_url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/tag/v1.2.3",
+  "published_at": "2026-12-28T11:36:51Z",
   "assets": [
     {
-      "name": "menos-eugene_1.2.2_x64.dmg",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_1.2.2_x64.dmg",
-      "size": 6727650
+      "name": "menos-eugene_1.2.3_x64.dmg",
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_x64.dmg",
+      "size": 6829748
     },
     {
       "name": "menos-eugene_macos-intel.app.zip",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_macos-intel.app.zip",
-      "size": 6569458
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_macos-intel.app.zip",
+      "size": 7057034
     },
     {
-      "name": "menos-eugene_1.2.2_aarch64.dmg",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_1.2.2_aarch64.dmg",
-      "size": 6552994
+      "name": "menos-eugene_1.2.3_aarch64.dmg",
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_aarch64.dmg",
+      "size": 6654794
     },
     {
       "name": "menos-eugene_macos-silicon.app.zip",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_macos-silicon.app.zip",
-      "size": 6235205
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_macos-silicon.app.zip",
+      "size": 6727156
     },
     {
-      "name": "menos-eugene_1.2.2_x64-setup.exe",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_1.2.2_x64-setup.exe",
-      "size": 4922538
+      "name": "menos-eugene_1.2.3_x64-setup.exe",
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_x64-setup.exe",
+      "size": 4962053
     },
     {
-      "name": "menos-eugene_1.2.2_x64_en-US.msi",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_1.2.2_x64_en-US.msi",
-      "size": 5849088
+      "name": "menos-eugene_1.2.3_x64_en-US.msi",
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_x64_en-US.msi",
+      "size": 6064978
     },
     {
-      "name": "menos-eugene_1.2.2_amd64.deb",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_1.2.2_amd64.deb",
-      "size": 6921148
+      "name": "menos-eugene_1.2.3_amd64.deb",
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_amd64.deb",
+      "size": 6993388
     },
     {
-      "name": "menos-eugene_1.2.2_amd64.AppImage",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.2/menos-eugene_1.2.2_amd64.AppImage",
-      "size": 85219832
+      "name": "menos-eugene_1.2.3_amd64.AppImage",
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_amd64.AppImage",
+      "size": 85268984
     }
   ]
 }
