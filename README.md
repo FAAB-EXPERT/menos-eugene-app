@@ -43,14 +43,16 @@ Vous pouvez également récupérer directement les installateurs depuis la page 
 
 | Système d'exploitation | Architecture | Format & Fichier | Taille | Téléchargement direct |
 | :--- | :--- | :--- | :--- | :--- |
-| **macOS Intel** *(Monterey 12+ → Sequoia)* | `x86_64` | `.dmg` (`menos-eugene_1.2.4_x64.dmg`) | `6.5 Mo` | [Télécharger `.dmg` (Intel)](./macos-intel/menos-eugene_1.2.4_x64.dmg) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.4_x64.dmg) |
-| **macOS Intel** *(Archive `.app.zip`)* | `x86_64` | `.zip` (`menos-eugene_macos-intel.app.zip`) | `6.7 Mo` | [Télécharger `.app.zip` (Intel)](./macos-intel/menos-eugene_macos-intel.app.zip) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_macos-intel.app.zip) |
-| **macOS Apple Silicon** *(M1 / M2 / M3 / M4)* | `aarch64 (ARM64)` | `.dmg` (`menos-eugene_1.2.4_aarch64.dmg`) | `6.3 Mo` | [Télécharger `.dmg` (Silicon)](./macos-silicon/menos-eugene_1.2.4_aarch64.dmg) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.4_aarch64.dmg) |
-| **macOS Apple Silicon** *(Archive `.app.zip`)* | `aarch64 (ARM64)` | `.zip` (`menos-eugene_macos-silicon.app.zip`) | `6.4 Mo` | [Télécharger `.app.zip` (Silicon)](./macos-silicon/menos-eugene_macos-silicon.app.zip) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_macos-silicon.app.zip) |
-| **Windows 10 / 11** *(Installeur recommandé)* | `x86_64 (64-bit)` | `.exe` (`menos-eugene_1.2.4_x64-setup.exe`) | `4.7 Mo` | [Télécharger `.exe`](./windows-x64/menos-eugene_1.2.4_x64-setup.exe) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.4_x64-setup.exe) |
-| **Windows 10 / 11** *(Package MSI)* | `x86_64 (64-bit)` | `.msi` (`menos-eugene_1.2.4_x64_en-US.msi`) | `5.8 Mo` | [Télécharger `.msi`](./windows-x64/menos-eugene_1.2.4_x64_en-US.msi) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.4_x64_en-US.msi) |
-| **Linux** *(Debian / Ubuntu / Mint)* | `x86_64 (amd64)` | `.deb` (`menos-eugene_1.2.4_amd64.deb`) | `6.7 Mo` | [Télécharger `.deb`](./linux-x64/menos-eugene_1.2.4_amd64.deb) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.4_amd64.deb) |
-| **Linux** *(AppImage universel)* | `x86_64 (amd64)` | `.AppImage` (`menos-eugene_1.2.4_amd64.AppImage`) | `81 Mo` | [Télécharger `.AppImage`](./linux-x64/menos-eugene_1.2.4_amd64.AppImage) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.4_amd64.AppImage) |
+| **macOS Intel** *(Monterey 12+ → Sequoia)* | `x86_64` | `.dmg` (`menos-eugene_1.2.4_x64.dmg`) | `6.8 Mo` | [Télécharger `.dmg` (Intel)](./macos-intel/menos-eugene_1.2.4_x64.dmg) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.4_x64.dmg) |
+| **macOS Intel** *(Archive `.app.zip`)* | `x86_64` | `.zip` (`menos-eugene_macos-intel.app.zip`) | `7.0 Mo` | [Télécharger `.app.zip` (Intel)](./macos-intel/menos-eugene_macos-intel.app.zip) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_macos-intel.app.zip) |
+| **macOS Apple Silicon** *(M1 / M2 / M3 / M4)* | `aarch64 (ARM64)` | `.dmg` (`menos-eugene_1.2.4_aarch64.dmg`) | `6.7 Mo` | [Télécharger `.dmg` (Silicon)](./macos-silicon/menos-eugene_1.2.4_aarch64.dmg) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.4_aarch64.dmg) |
+| **macOS Apple Silicon** *(Archive `.app.zip`)* | `aarch64 (ARM64)` | `.zip` (`menos-eugene_macos-silicon.app.zip`) | `6.9 Mo` | [Télécharger `.app.zip` (Silicon)](./macos-silicon/menos-eugene_macos-silicon.app.zip) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_macos-silicon.app.zip) |
+| **Windows 10 / 11** *(v1.2.3 — v1.2.4 en attente CI)* | `x86_64 (64-bit)` | `.exe` (`menos-eugene_1.2.3_x64-setup.exe`) | `4.7 Mo` | [Télécharger `.exe`](./windows-x64/menos-eugene_1.2.3_x64-setup.exe) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.3_x64-setup.exe) |
+| **Windows 10 / 11** *(Package MSI — v1.2.3)* | `x86_64 (64-bit)` | `.msi` (`menos-eugene_1.2.3_x64_en-US.msi`) | `5.8 Mo` | [Télécharger `.msi`](./windows-x64/menos-eugene_1.2.3_x64_en-US.msi) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.3_x64_en-US.msi) |
+| **Linux** *(Debian / Ubuntu / Mint — v1.2.3)* | `x86_64 (amd64)` | `.deb` (`menos-eugene_1.2.3_amd64.deb`) | `6.7 Mo` | [Télécharger `.deb`](./linux-x64/menos-eugene_1.2.3_amd64.deb) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.3_amd64.deb) |
+| **Linux** *(AppImage universel — v1.2.3)* | `x86_64 (amd64)` | `.AppImage` (`menos-eugene_1.2.3_amd64.AppImage`) | `81.3 Mo` | [Télécharger `.AppImage`](./linux-x64/menos-eugene_1.2.3_amd64.AppImage) · [Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.3_amd64.AppImage) |
+
+> **Statut Windows & Linux :** les builds natifs `v1.2.4` Windows et Linux seront ajoutés dès la réinitialisation du quota GitHub Actions. En attendant, les vrais installateurs `v1.2.3` restent proposés ci-dessus (sans boucle de mise à jour).
 
 > **Intégrité :** Empreintes SHA-256 disponibles dans [`SHA256SUMS.txt`](./SHA256SUMS.txt) ([Release v1.2.4](https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/SHA256SUMS.txt)) · Manifeste de mise à jour : [`latest.json`](./latest.json).
 
@@ -60,10 +62,21 @@ Vous pouvez également récupérer directement les installateurs depuis la page 
 
 ## Nouveautés de la version `v1.2.4`
 
+- **Catalogue étendu à 229 extensions (+64 nouvelles) :** IA Codage & Gemini (`ChatGPT`, `Claude AI`, `DeepSeek`, `Gemini Web`, `Google AI Studio`, `Google Colab`, `Google Flow`, `Google Stitch`, `NotebookLM`, `Perplexity`, `Bolt.new`, `Lovable`, `Replit`, `v0`), IA Photo/Vidéo/3D/AEC/LaTeX (`Midjourney`, `Firefly`, `Runway`, `Kling`, `Meshy`, `Spline 3D`, `Gamma`, `Overleaf`, etc.), Cloud/PaaS & Bases Serverless (`AWS`, `Azure`, `GCP`, `Cloudflare`, `Supabase`, `Firebase`, `Vercel`, `Netlify`, `Railway`, `Neon`, `Turso`, `MongoDB Atlas`).
+- **Calendrier & Pilotage Pro (`agenda-calendrier` v2.0) :** 4 vues calendrier, Macro-Planning FCFA, suivi & écarts, diagramme de Gantt, matrice RACI, Kanban et export CSV / `.ics`.
+- **SQL Studio & Dev Runner multi-stacks :** requêtage multi-moteurs (`DuckDB` externe, `SQLite`, `PostgreSQL`, `MySQL`), exécution directe des projets Web/Node/Bun/Python/Rust/Go/PHP/Tauri/Electron depuis Code Studio avec terminal intégré (`/api/v1/dev/*`), exécution silencieuse cross-OS et assistant clavier `smartCodeAssist`.
+- **Navigation multi-vues, thèmes universels & explorateur enrichi :** mode côte à côte persistant, propagation instantanée du thème Clair/Sombre dans toutes les extensions iframe (`MenosEugeneSDK`), déplacement/export Bureau/import de dossier filtré et guide multi-OS des moteurs (`/api/v1/toolchains/guide`).
+- **Détection PWA renforcée :** sondage automatique des manifestes standards même derrière un login et nouveau bouton pilule **« Installer »** dans la barre d'adresse.
+
+<details>
+<summary>Voir les nouveautés de la version <code>v1.2.3</code></summary>
+
 - **Édition complète des Profils isolés :** champ **e-mail** (`email?: string`) sur chaque profil, bouton **Modifier (`✎`)** sur tous les profils (y compris `Profil 1` et le profil actif) pour changer nom, e-mail et couleur **sans perdre les cookies/sessions**, plus raccourci **« Compte Google »**.
 - **Curseur fluide dans Google Mode IA (macOS Intel) :** routage natif optimisé, déplacement synchrone 0 ms avec repaint silencieux du curseur (`forceCaretRepaint`), pause automatique du traducteur pendant la frappe et exemption de tous les domaines `google.*`.
 - **Catalogue massif de 165 extensions :** `Horloge & Fuseaux`, `Agenda`, `Météo`, `LaTeX Studio`, séparation de `Data Engineering`, `Code Studio`, `App Builder`, `App Migrator`, **7 moteurs externes** (`Python`, `Node.js`, `Rust`, `Go`, `PHP`, `React`, `Next.js`), **20 réseaux sociaux**, **8 Chat Pro**, **16 TV CI**, **18 Radios CI**, **27 Médias**, **12 Éducation**, **19 Emploi**, **13 Voyages** et **10 Shopping**.
 - **Studio IDE, Toolchains & API locale :** `StudioIdeWorkspace`, détection automatique des moteurs externes (`POST /api/v1/toolchains/ensure`), nouvelles routes fichiers sandboxés (`write`, `duplicate`, `upload-b64`, `raw`) et amélioration du rendu d'icônes PWA macOS HIG.
+
+</details>
 
 <details>
 <summary>Voir les nouveautés de la version <code>v1.2.2</code></summary>
@@ -146,14 +159,14 @@ Vous pouvez également récupérer directement les installateurs depuis la page 
 2. Lancez l'assistant d'installation. Si Windows SmartScreen s'affiche, cliquez sur **Informations complémentaires → Exécuter quand même**.
 
 ### Linux (`x64`)
-- **Debian / Ubuntu / Mint (`.deb`) :**
+- **Debian / Ubuntu / Mint (`.deb` — v1.2.3 en attente CI v1.2.4) :**
   ```bash
-  sudo apt install ./linux-x64/menos-eugene_1.2.4_amd64.deb
+  sudo apt install ./linux-x64/menos-eugene_1.2.3_amd64.deb
   ```
 - **AppImage universel :**
   ```bash
-  chmod +x menos-eugene_1.2.4_amd64.AppImage
-  ./menos-eugene_1.2.4_amd64.AppImage
+  chmod +x menos-eugene_1.2.3_amd64.AppImage
+  ./menos-eugene_1.2.3_amd64.AppImage
   ```
 
 ---

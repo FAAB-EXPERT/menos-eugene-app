@@ -1,19 +1,29 @@
 {
   "version": "1.2.4",
-  "notes": "Menos-Eugène v1.2.4 : 229 extensions, Calendrier & Pilotage Pro (Programmes/Gantt/RACI/Macro), Split-Screen 3 fenêtres, Météo Monde CSV, Exécuteur universel & synchronisation instantanée des thèmes.",
-  "pub_date": "2026-12-30T17:49:28.508Z",
-  "platforms": {
-    "darwin-x86_64": {
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.4_x64.dmg"
+  "name": "Menos-Eugène v1.2.4",
+  "notes": "Menos-Eugène v1.2.4 (macOS Intel & Apple Silicon) : 229 extensions (+64 IA/Cloud/DB), Calendrier & Pilotage Pro (Gantt/RACI/Macro FCFA), SQL Studio, Dev Runner multi-stacks, navigation multi-vues côte à côte, thèmes universels iframe et détection PWA renforcée. (Builds natifs Windows & Linux v1.2.4 en attente de réinitialisation du quota GitHub Actions — v1.2.3 conservée pour Win/Linux.)",
+  "release_url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/tag/v1.2.4",
+  "published_at": "2026-12-30T17:50:02Z",
+  "assets": [
+    {
+      "name": "menos-eugene_1.2.4_x64.dmg",
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.4_x64.dmg",
+      "size": 7145319
     },
-    "darwin-aarch64": {
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.4_aarch64.dmg"
+    {
+      "name": "menos-eugene_macos-intel.app.zip",
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_macos-intel.app.zip",
+      "size": 7370155
     },
-    "windows-x86_64": {
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_x64-setup.exe"
+    {
+      "name": "menos-eugene_1.2.4_aarch64.dmg",
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.4_aarch64.dmg",
+      "size": 6979534
     },
-    "linux-x86_64": {
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_amd64.AppImage"
+    {
+      "name": "menos-eugene_macos-silicon.app.zip",
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_macos-silicon.app.zip",
+      "size": 7205268
     }
-  }
+  ]
 }
