@@ -1,49 +1,19 @@
 {
-  "version": "1.2.3",
-  "name": "Menos-Eugène v1.2.3",
-  "notes": "### Correctifs & Nouveautés de Menos-Eugène v1.2.3\n\n- **Édition complète des Profils isolés** : ajout du champ **e-mail** (`email?: string`) sur chaque profil, bouton **Modifier (`✎`)** disponible sur tous les profils (y compris `Profil 1` et le profil actif) pour changer nom, e-mail et couleur **sans perdre les cookies/sessions**, plus raccourci **« Compte Google »** (`AccountChooser`).\n- **Curseur fluide dans Google Mode IA (macOS Intel)** : routage natif optimisé dans `macos_webview.rs`, déplacement synchrone 0 ms avec repaint silencieux du curseur (`forceCaretRepaint`), pause automatique du traducteur pendant la frappe (`typingUntil`), exemption des domaines `google.*` et debounce `180 ms` sur le filtre médias (`adblock.rs`).\n- **Catalogue massif de 165 extensions (`extensions-menos/catalog.json`)** :\n  - **Productivité & IA/Data** : `Horloge & Fuseaux`, `Agenda`, `Météo`, `LaTeX Studio`, séparation de `Data Engineering` et mise à jour de `Data Science`.\n  - **Dev, Moteurs externes & Convertisseurs** : `Code Studio`, `App Builder`, `App Migrator`, `Python`, `Node.js`, `Rust`, `Go`, `PHP`, `React`, `Next.js` (détection des toolchains externes sans alourdir le binaire).\n  - **20 Réseaux sociaux**, **8 Chat Pro**, **16 TV CI**, **18 Radios CI**, **27 Médias**, **12 Éducation**, **19 Emploi**, **13 Voyages** et **10 Shopping**.\n- **Nouveaux modules Studio IDE & Toolchains** : `StudioIdeWorkspace.tsx`, `src-tauri/src/toolchains.rs` (`POST /api/v1/toolchains/ensure`), nouvelles routes fichiers sandboxés (`/api/v1/ext-fs/write`, `duplicate`, `upload-b64`, `raw`), et amélioration du rendu d'icônes PWA macOS HIG.\n- **Spécification micro-frontends** : ajout de `MENOS_MICROFRONTEND_SPEC.md` (QQOQCCP, 5 Pourquoi, 5M Ishikawa, schéma `manifest.json`, SDK et feuille CSS officielle `--me-*`).\n\nVérification d'intégrité incluse dans `SHA256SUMS.txt`.",
-  "release_url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/tag/v1.2.3",
-  "published_at": "2026-12-28T11:36:51Z",
-  "assets": [
-    {
-      "name": "menos-eugene_1.2.3_x64.dmg",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_x64.dmg",
-      "size": 6829748
+  "version": "1.2.4",
+  "notes": "Menos-Eugène v1.2.4 : 229 extensions, Calendrier & Pilotage Pro (Programmes/Gantt/RACI/Macro), Split-Screen 3 fenêtres, Météo Monde CSV, Exécuteur universel & synchronisation instantanée des thèmes.",
+  "pub_date": "2026-12-30T17:49:28.508Z",
+  "platforms": {
+    "darwin-x86_64": {
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.4_x64.dmg"
     },
-    {
-      "name": "menos-eugene_macos-intel.app.zip",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_macos-intel.app.zip",
-      "size": 7057034
+    "darwin-aarch64": {
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.4/menos-eugene_1.2.4_aarch64.dmg"
     },
-    {
-      "name": "menos-eugene_1.2.3_aarch64.dmg",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_aarch64.dmg",
-      "size": 6654794
+    "windows-x86_64": {
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_x64-setup.exe"
     },
-    {
-      "name": "menos-eugene_macos-silicon.app.zip",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_macos-silicon.app.zip",
-      "size": 6727156
-    },
-    {
-      "name": "menos-eugene_1.2.3_x64-setup.exe",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_x64-setup.exe",
-      "size": 4962053
-    },
-    {
-      "name": "menos-eugene_1.2.3_x64_en-US.msi",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_x64_en-US.msi",
-      "size": 6064978
-    },
-    {
-      "name": "menos-eugene_1.2.3_amd64.deb",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_amd64.deb",
-      "size": 6993388
-    },
-    {
-      "name": "menos-eugene_1.2.3_amd64.AppImage",
-      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_amd64.AppImage",
-      "size": 85268984
+    "linux-x86_64": {
+      "url": "https://github.com/FAAB-EXPERT/menos-eugene-app/releases/download/v1.2.3/menos-eugene_1.2.3_amd64.AppImage"
     }
-  ]
+  }
 }
